@@ -1,0 +1,20 @@
+# Virtual Environment
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Models
+models/
+!models/README.md
+
+# Datasets
+dataset/*.csv
+
+# Training checkpoints
+checkpoint-*/
+
+# Generated reports
+Security_Report.pdf
+analysis_history.csv
